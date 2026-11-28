@@ -2,3 +2,5 @@
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
 
 .range .reveal{opacity:1;transform:none}
+
+.map-link{display:inline-flex;align-items:center;gap:12px;border-bottom:1px solid #000;padding-bottom:9px;color:#000;font-size:11px;letter-spacing:.1em;font-weight:700}.map-link b{font-size:17px;color:#000}.map-link:hover{color:#fff;border-color:#fff}.map-link:hover b{color:#fff}
